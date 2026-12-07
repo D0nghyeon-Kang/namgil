@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://namgil-theta.vercel.app/"><img src="https://img.shields.io/badge/시연_사이트-LIVE-0F7A4A?style=for-the-badge&logo=githubpages&logoColor=white" alt="시연 사이트"></a>
+  <a href="https://namgu-namgil.vercel.app/"><img src="https://img.shields.io/badge/시연_사이트-LIVE-0F7A4A?style=for-the-badge&logo=githubpages&logoColor=white" alt="시연 사이트"></a>
   <a href="docs/proposal.md"><img src="https://img.shields.io/badge/제안서-Markdown-14214D?style=for-the-badge&logo=markdown&logoColor=white" alt="제안서"></a>
   <a href="brand/brand-guidelines.pdf"><img src="https://img.shields.io/badge/브랜드_가이드-PDF-C9F227?style=for-the-badge&logo=adobeacrobatreader&logoColor=14214D" alt="브랜드 가이드"></a>
   <a href="https://www.figma.com/design/cFMxfhS2Hyu85H8uXNbEAx"><img src="https://img.shields.io/badge/캐릭터-Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="캐릭터 Figma"></a>
@@ -15,14 +15,16 @@
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
   <img src="https://img.shields.io/badge/KakaoTalk_채널-FFCD00?style=flat-square&logo=kakaotalk&logoColor=black" alt="KakaoTalk 채널">
   <img src="https://img.shields.io/badge/온통청년_Open_API-0B7A6E?style=flat-square" alt="온통청년 Open API">
+  <img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini API">
+  <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel">
   <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white" alt="Figma">
 </p>
 
 <p align="center">
   <b>2026 대구광역시 남구 AI 행정혁신 경진대회</b> 개인 부문 출품작<br>
   남구청 · 계명대학교 창업지원단 주최 · 만든 사람 <a href="https://github.com/D0nghyeon-Kang"><b>D0nghyeon-Kang</b></a> · 2026.12<br>
-  🌐 소개 사이트 <a href="https://namgil-theta.vercel.app/">namgil-theta.vercel.app</a><br>
-  💬 상담 앱 <a href="https://namgil-theta.vercel.app/app.html">namgil-theta.vercel.app/app.html</a> (Gemini 연결)
+  🌐 소개 사이트 <a href="https://namgu-namgil.vercel.app/">namgu-namgil.vercel.app</a><br>
+  💬 상담 앱 <a href="https://namgu-namgil.vercel.app/app.html">namgu-namgil.vercel.app/app.html</a> (Gemini 연결)
 </p>
 
 <br>
@@ -224,11 +226,11 @@ flowchart LR
 
 ## ⚙️ 실행하기
 
-배포된 시연 사이트: **https://namgil-theta.vercel.app/** (Vercel, 상담 앱은 Gemini로 말을 이해) · 예비 주소 https://d0nghyeon-kang.github.io/namgil-demo/ (GitHub Pages, 규칙 방식만)
+배포된 시연 사이트: **https://namgu-namgil.vercel.app/** (Vercel, 상담 앱은 Gemini로 말을 이해) · 예비 주소 https://d0nghyeon-kang.github.io/namgil-demo/ (GitHub Pages, 규칙 방식만)
 
 공개 저장소 [namgil-demo](https://github.com/D0nghyeon-Kang/namgil-demo)에 올리면 두 곳 모두 자동으로 다시 배포돼요. Gemini 함수는 `site/api/understand.js`, 키는 Vercel 환경 변수 `GEMINI_API_KEY`에만 있어요.
 
-- 소개 페이지: `index.html` · 상담 앱(남길이와 대화): [`app.html`](https://namgil-theta.vercel.app/app.html)
+- 소개 페이지: `index.html` · 상담 앱(남길이와 대화): [`app.html`](https://namgu-namgil.vercel.app/app.html)
 
 로컬에서는 빌드 없이 정적 파일로 열려요.
 
