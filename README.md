@@ -4,6 +4,7 @@
 
 <p align="center">
   <a href="https://namgu-namgil.vercel.app/"><img src="https://img.shields.io/badge/시연_사이트-LIVE-0F7A4A?style=for-the-badge&logo=githubpages&logoColor=white" alt="시연 사이트"></a>
+  <a href="https://youtu.be/fpiPAxNbrmw"><img src="https://img.shields.io/badge/시연_영상-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="시연 영상"></a>
   <a href="docs/proposal.md"><img src="https://img.shields.io/badge/제안서-Markdown-14214D?style=for-the-badge&logo=markdown&logoColor=white" alt="제안서"></a>
   <a href="brand/brand-guidelines.pdf"><img src="https://img.shields.io/badge/브랜드_가이드-PDF-C9F227?style=for-the-badge&logo=adobeacrobatreader&logoColor=14214D" alt="브랜드 가이드"></a>
   <a href="https://www.figma.com/design/cFMxfhS2Hyu85H8uXNbEAx"><img src="https://img.shields.io/badge/캐릭터-Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="캐릭터 Figma"></a>
@@ -24,7 +25,8 @@
   <b>2026 대구광역시 남구 AI 행정혁신 경진대회</b> 개인 부문 출품작<br>
   남구청 · 계명대학교 창업지원단 주최 · 만든 사람 <a href="https://github.com/D0nghyeon-Kang"><b>D0nghyeon-Kang</b></a> · 2026.12<br>
   🌐 소개 사이트 <a href="https://namgu-namgil.vercel.app/">namgu-namgil.vercel.app</a><br>
-  💬 상담 앱 <a href="https://namgu-namgil.vercel.app/app.html">namgu-namgil.vercel.app/app.html</a>
+  💬 상담 앱 <a href="https://namgu-namgil.vercel.app/app.html">namgu-namgil.vercel.app/app.html</a><br>
+  🎬 시연 영상 <a href="https://youtu.be/fpiPAxNbrmw">youtu.be/fpiPAxNbrmw</a>
 </p>
 
 <br>
