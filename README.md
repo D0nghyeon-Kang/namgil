@@ -1,0 +1,249 @@
+<p align="center">
+  <img src="docs/assets/banner.png" alt="남길 — 청년이 남구에 남길" width="100%">
+</p>
+
+<p align="center">
+  <a href="docs/proposal.md"><img src="https://img.shields.io/badge/제안서-Markdown-14214D?style=for-the-badge&logo=markdown&logoColor=white" alt="제안서"></a>
+  <a href="brand/brand-guidelines.pdf"><img src="https://img.shields.io/badge/브랜드_가이드-PDF-C9F227?style=for-the-badge&logo=adobeacrobatreader&logoColor=14214D" alt="브랜드 가이드"></a>
+  <a href="https://www.figma.com/design/cFMxfhS2Hyu85H8uXNbEAx"><img src="https://img.shields.io/badge/캐릭터-Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="캐릭터 Figma"></a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/KakaoTalk_채널-FFCD00?style=flat-square&logo=kakaotalk&logoColor=black" alt="KakaoTalk 채널">
+  <img src="https://img.shields.io/badge/온통청년_Open_API-0B7A6E?style=flat-square" alt="온통청년 Open API">
+  <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white" alt="Figma">
+</p>
+
+<p align="center">
+  <b>2026 대구광역시 남구 AI 행정혁신 경진대회</b> 개인 부문 출품작<br>
+  남구청 · 계명대학교 창업지원단 주최 · 만든 사람 <a href="https://github.com/D0nghyeon-Kang"><b>D0nghyeon-Kang</b></a> · 2026.12
+</p>
+
+<br>
+
+> **남길**은 대구 남구 청년이 카카오톡 채널에서 "26살, 대명동 원룸 월세, 알바 중"처럼 **내 상황을 말하면**,
+> 국가·대구시·남구 청년정책을 한 번에 검토해 **지금 신청할 수 있는 것을 조건별 근거와 함께** 알려 주는 청년정책 AI 상담 서비스예요.
+> 이름은 '남구의 길'이자 **청년이 남구에 남는 길**이라는 뜻이에요.
+> 자격 판정은 공고 조건을 옮긴 규칙이 하고, AI는 대화를 이해해 설명만 해요. 처음 3개월은 **남구청년센터 상담사가 먼저 확인**한 뒤 보내요.
+
+<br>
+
+## 📌 한눈에 보기
+
+<table>
+  <tr>
+    <td align="center" width="25%"><h3>30.9%</h3>남구 인구 감소<br><sub>2000년 196,286명 → 2025년 135,542명</sub></td>
+    <td align="center" width="25%"><h3>63.3%</h3>3년 안 이주 의향(20대)<br><sub>2026 남구 주민 506명 조사</sub></td>
+    <td align="center" width="25%"><h3>33.6%</h3>대구 청년 주거 사업 집행률<br><sub>예산이 있어도 청년에게 안 닿음</sub></td>
+    <td align="center" width="25%"><h3>3단계</h3>신청 가능 · 확인 필요 · 해당 없음<br><sub>조건마다 근거 표시</sub></td>
+  </tr>
+</table>
+
+<br>
+
+## 🎬 화면
+
+<p align="center">
+  <img src="docs/assets/screens/01-hero-chat.png" alt="첫 화면과 상담 창" width="100%">
+  <br><sub><b>① 상담 창</b> — 상황을 말하거나 칩을 누르면 정책을 신청 가능 / 확인 필요 / 해당 없음으로 나누고 조건별 ✓ ? ✕ 근거를 보여 줘요</sub>
+</p>
+
+<table>
+  <tr>
+    <td width="50%"><img src="docs/assets/screens/02-review.png" alt="상담사 검수 화면"><p align="center"><sub><b>② 상담사 검수</b> — 들어온 상담 목록 옆에 AI 판정 초안, '승인하고 보내기'로 사람이 먼저 확인해요</sub></p></td>
+    <td width="50%"><img src="docs/assets/screens/03-features.png" alt="판정 근거와 마감 알림"><p align="center"><sub><b>③ 근거 · 알림 · 권한</b> — 조건 체크리스트, 마감 7일·1일 전 알림톡, AI가 하는 일과 안 하는 일</sub></p></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="docs/assets/screens/04-dashboard.png" alt="행정 대시보드"><p align="center"><sub><b>④ 행정 대시보드</b> — 많이 찾은 정책과 탈락 원인을 동·연령대 집계로만 보여 줘요(시연용 가상 수치)</sub></p></td>
+    <td width="50%"><img src="docs/assets/screens/06-faq.png" alt="도입 질문과 일정"><p align="center"><sub><b>⑤ 도입 질문 · 일정</b> — 정확도, 개인정보, 앱 설치, 2027년 4단계 도입 일정</sub></p></td>
+  </tr>
+</table>
+
+### 📱 모바일
+
+<p align="center">
+  <img src="docs/assets/screens/mobile.png" alt="모바일 화면: 상담 창, 검수, 대시보드, 질문" width="100%">
+  <br><sub>390px 기준 · 상담 창 · 상담사 검수 · 대시보드 · 도입 질문</sub>
+</p>
+
+<br>
+
+## 💡 왜 만들었나
+
+남구는 청년을 지원하는 정책이 늘고 있지만, 정작 청년은 받을 수 있는 정책을 찾지 못해 놓치고 있어요.
+
+| 지표 | 값 |
+|---|---|
+| 청년 인구 | 20~34세가 2005년 49,345명 → 2025년 25,220명, 전체의 27.4% → 18.6% |
+| 이주 의향 | 3년 안에 남구를 떠날 의향이 있는 20대 63.3% (2026, 남구 주민 506명) |
+| 정책 규모 | 대구시만 2026년 청년정책 84개 사업 · 1,864억 원, 여기에 중앙부처·남구 사업이 겹쳐요 |
+| 닿지 않는 예산 | 대구시 청년 주거 대출이자 지원 2개 사업 집행률 33.6% |
+| 정보 격차 | 정부 청년정책 계획을 자세히 아는 청년 15.5%, 연 소득 2,400만 원 미만은 7.1% |
+
+정책이 부족한 게 아니라, **정책과 청년을 잇는 길이 끊겨 있는** 문제예요. 정부도 2027년 1월 '온통청년'에 AI 추천을 붙일 예정이지만, 전국 단위라 남구의 작은 구 사업·청년센터 프로그램·전입 청년 대상 정책까지 세밀하게 담기 어려워요. 그래서 남길은 **남구에서 바로 도입할 수 있는 구 단위 서비스**로 설계했어요.
+
+<br>
+
+## 🧭 설계 원칙
+
+| 원칙 | 구현 |
+| --- | --- |
+| **판정은 AI가 하지 않는다** | 자격 판정은 공고 조건을 옮긴 규칙이 계산해요. AI는 대화를 이해하고 결과를 쉬운 말로 설명하는 일만 맡아요 |
+| **근거가 없으면 답하지 않는다** | 공고 원문에서 근거를 찾지 못하면 '담당 부서 확인 필요'와 연락처를 안내해요 |
+| **모르는 조건은 추측하지 않는다** | 소득 기준처럼 청년이 바로 알기 어려운 조건은 '확인 필요'로 표시하고 확인 방법을 알려 줘요 |
+| **사람이 먼저 검수한다** | 공개 전 3개월은 남구청년센터 상담사가 AI 답을 확인한 뒤 청년에게 보내요 |
+| **개인정보는 최소로 받는다** | 실명·주민등록번호는 받지 않고, 구청 통계는 동·연령대 집계로만 봐요 |
+
+<br>
+
+## 🏛️ 남구청 도입 방식
+
+새 앱이나 새 조직 없이, 남구가 이미 가진 창구와 조직 위에 올려요.
+
+| 구성 | 남구의 기존 자원 | 남길의 역할 |
+| --- | --- | --- |
+| 청년 접점 ① | 남구청 카카오톡 채널 | 채널 메뉴에 '청년정책 찾기' 추가, 앱 설치 없이 이용 |
+| 청년 접점 ② | 행정복지센터 전입신고 창구 | 전입 청년에게 QR 안내문 → 청년 이사비 지원 등 바로 안내 |
+| 운영 부서 | 인구정책국 (2025년 전국 기초지자체 최초 신설) | 정책 DB 관리, 새 공고의 조건 검수 |
+| 현장 검수 | 남구청년센터 | 1단계 상담사 검수, 심층 상담 연결 |
+| 청년 참여 | 남구 청년정책네트워크 | 정확도 검증용 청년 사례 작성, 대시보드 결과로 정책 제안 |
+
+<br>
+
+## 🏗️ 시스템 구조
+
+```mermaid
+flowchart LR
+    subgraph SRC["공고 수집"]
+        A["온통청년 Open API<br/>중앙·대구시 정책"]
+        B["남구청 공고"]
+        C["남구청년센터 공지"]
+    end
+    subgraph DB["청년정책 DB"]
+        X["AI가 자격 조건 추출<br/>연령·거주·소득·주택·활동·기간"] --> Y["담당자 검수 후 게시"]
+    end
+    subgraph USE["이용"]
+        K["카카오톡 채널 · 전입 QR<br/>청년 대화"] --> J["규칙 판정<br/>신청 가능 · 확인 필요 · 해당 없음"]
+        J --> R["상담사 검수<br/>1단계 3개월"]
+        R --> N["근거 카드 · 서류 · 마감 알림톡"]
+        J -- "익명 집계" --> D["남구청 행정 대시보드<br/>수요 · 탈락 지점"]
+    end
+    A & B & C --> X
+    Y --> J
+```
+
+<br>
+
+## 🔬 기술적으로 고민한 것
+
+<details open>
+<summary><b>판정 — 그럴듯한 오답을 막기</b></summary>
+<br>
+
+- **규칙 판정 + AI 설명** — 조건값(나이, 전입 여부, 무주택, 월세, 활동 상태, 소득)을 정책별 조건과 대조해 `✓ 충족 / ? 확인 필요 / ✕ 미충족`으로 나누고, 하나라도 ✕이면 '해당 없음', ?가 있으면 '확인 필요'로 판정해요. 같은 입력이면 항상 같은 결과가 나와요.
+- **되묻기** — 나이·주거·활동·거주·소득 중 빠진 조건만 하나씩 물어보고 선택 칩을 보여 줘요.
+- **중복 수혜 안내** — 함께 받을 수 없는 정책은 "이 정책을 받으면 저 정책은 신청할 수 없어요"처럼 미리 알려 줘요.
+
+</details>
+
+<details open>
+<summary><b>정확도 — 공개 전에 숫자로 확인</b></summary>
+<br>
+
+- 남구 청년정책네트워크 위원과 함께 남구 청년의 대표 상황 **30건**(대학생, 취업 준비생, 사회초년생, 전입 예정자, 청년 창업자 등)을 만들고, 인구정책국 담당자가 정답을 정해요.
+- **공개 기준(제안)**: 판정 일치율 95% 이상, 받을 수 있는데 '해당 없음'으로 안내한 경우 0건.
+- 공고가 바뀔 때마다 같은 사례로 다시 채점해요.
+
+</details>
+
+<details open>
+<summary><b>디자인 — 모퉁이 길 하나</b></summary>
+<br>
+
+- 로고는 `brand-identity` 스킬로 세 방향을 만들어 고른 **모퉁이 길**이에요. 남길의 첫 자음 'ㄴ'을 한 번 꺾이는 굵은 길로 그리고, 끝의 라임색 점이 '도착할 정책'이에요. 색은 대회 포스터의 남색(#14214d)과 라임(#c9f227)을 이어받았어요.
+- 시연 페이지는 `design-taste-frontend` 스킬 절차로 만들고, 1440 · 1024 · 820 · 768 · 390 레이아웃 검사를 돌렸어요.
+- 안내 캐릭터는 남구 대표 캐릭터 **너미·마지**를 쓰는 것이 기본안이고, 쓸 수 없을 때를 위해 전용 캐릭터 **남길이**를 [Figma](https://www.figma.com/design/cFMxfhS2Hyu85H8uXNbEAx)에 만들어 뒀어요.
+
+</details>
+
+<br>
+
+## 🧸 안내 캐릭터 남길이
+
+<p align="center"><img src="character/namgili-sheet.png" alt="남길이 포즈 3종: 인사, 안내, 알림" width="100%"></p>
+
+남구 골목 모퉁이마다 서 있는 '길 안내 표지판'을 모티브로 디자인한 **남길이**는 청년이 남구에서 자기 길을 찾고, 남구에 남을 수 있도록 돕는 안내 캐릭터예요.
+
+- **둥근 남색 몸** — 밤길에도 눈에 띄는 표지판처럼 든든하고 믿음직한 모습
+- **머리 위 라임색 점** — 청년이 도착할 목적지, 곧 받을 수 있는 정책. 남길 로고의 도착 점과 같은 색
+- **표지판과 종** — 표지판으로 정책의 방향을 가리키고, 종을 울려 마감을 미리 알려 줌
+- **성격** — 길눈이 밝고 꼼꼼한 남구 토박이 안내원. 모르는 것은 아는 척하지 않고 담당 부서를 알려 줌
+
+<br>
+
+## 🗣️ 시연 시나리오
+
+| 입력 | 보여주는 것 |
+| --- | --- |
+| 26살, 대명동 원룸 월세, 알바 중 | 소득 기준을 되물음 → '잘 모름' → 청년임대주택·취트키 신청 가능, 월세 지원 확인 필요, 이사비 지원 해당 없음(신규 전입자 대상) |
+| 31살, 남구로 이사 예정, 회사 다녀요 | 전입 예정 청년 → 남구 청년 이사비 지원이 후보로 올라오고, 소득 기준을 답하면 신청 가능 / 확인 필요로 갈려요 |
+| 23살 부모님 집, 창업 준비 중 | 무주택 세대주 조건 미충족 → 주거 정책 해당 없음, 남구다운 청년 창업 지원 안내 |
+
+<br>
+
+## ⚠️ 한계
+
+- 시연의 정책 조건은 **2026년 12월 보도·공고 기준**으로 단순화했어요. 실제 신청 전에는 공고 원문을 확인해야 해요.
+- 행정 대시보드의 숫자는 **시연용 가상 수치**예요. 실제 운영 시 상담 기록을 동·연령대 단위로 익명 집계해 채워요.
+- 시연 페이지의 상담은 규칙 기반 데모이고, 생성형 AI 연동과 카카오톡 채널 연결은 도입 단계에서 구현해요.
+- 너미·마지는 남구청의 저작물이라 이 저장소에 이미지를 넣지 않았어요. 사용은 남구청과 협의해요.
+- 배우 김남길 씨 공익 캠페인은 **제안 아이디어**이며 본인·소속사와 협의된 내용이 아니에요.
+
+<br>
+
+## 👤 만든 사람
+
+| | GitHub | 맡은 일 |
+|:---:|:---:|---|
+| <img src="https://github.com/D0nghyeon-Kang.png" width="64"> | [@D0nghyeon-Kang](https://github.com/D0nghyeon-Kang) | 기획 · 제안서 · 시연 페이지 · 브랜드 · 캐릭터 |
+
+<br>
+
+## ⚙️ 실행하기
+
+빌드 없이 정적 파일로 열려요.
+
+```bash
+cd site
+python3 -m http.server 8000      # http://localhost:8000
+```
+
+<details>
+<summary><b>📁 폴더 구조</b></summary>
+
+```
+site/                 시연 페이지 (index.html + design-taste-frontend 키트 중 쓰는 파일만)
+brand/                로고(SVG·PNG, 앱 아이콘, 파비콘), 브랜드 가이드 PDF, 디자인 토큰
+character/            안내 캐릭터 남길이 (SVG·PNG, 포즈 시트)
+docs/
+  proposal.md         경진대회 제안서 본문
+  sources.md          제안서 근거 자료 목록
+  assets/             README 배너와 화면 캡처
+```
+
+</details>
+
+<br>
+
+## 📚 출처
+
+- 근거 자료 목록: [`docs/sources.md`](docs/sources.md)
+- 폰트: Gothic A1, IBM Plex Sans (SIL OFL 1.1)
+- 남구 대표 캐릭터 너미·마지: 대구광역시 남구청 저작물 (이 저장소에 이미지 없음)
+
+<br>
+
+<p align="center"><sub>대구광역시 남구청 공식 서비스가 아닌 경진대회 제안용 시제품이에요 · © 2026 남길 by D0nghyeon-Kang</sub></p>

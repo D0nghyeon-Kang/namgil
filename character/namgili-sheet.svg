@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" width="1920" height="840">
+<rect width="960" height="420" fill="#f7f8fb"/>
+<text x="40" y="44" font-family="Gothic A1, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="24" font-weight="700" fill="#0f1733">남길이 · 남길 안내 캐릭터 (너미·마지 대체안)</text>
+<g transform="translate(40,70)">
+  <ellipse cx="120" cy="262" rx="62" ry="8" fill="#0f1733" opacity=".08"/>
+  <!-- 발 -->
+  <rect x="82" y="232" width="30" height="24" rx="12" fill="#14214d"/>
+  <rect x="128" y="232" width="30" height="24" rx="12" fill="#14214d"/>
+  <path d="M62 150 Q36 160 40 186" fill="none" stroke="#14214d" stroke-width="18" stroke-linecap="round"/><path d="M178 140 Q206 112 202 84" fill="none" stroke="#14214d" stroke-width="18" stroke-linecap="round"/><circle cx="202" cy="80" r="11" fill="#14214d"/>
+  <!-- 몸: 둥근 길모퉁이 표지 -->
+  <rect x="54" y="70" width="132" height="172" rx="60" fill="#14214d"/>
+  <!-- 얼굴 -->
+  <ellipse cx="98" cy="128" rx="17" ry="19" fill="#ffffff"/><ellipse cx="142" cy="128" rx="17" ry="19" fill="#ffffff"/>
+  <circle cx="101" cy="131" r="8" fill="#0f1733"/><circle cx="145" cy="131" r="8" fill="#0f1733"/>
+  <circle cx="104" cy="127" r="3" fill="#ffffff"/><circle cx="148" cy="127" r="3" fill="#ffffff"/>
+  <path d="M100 150 Q120 166 140 150" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/>
+  <ellipse cx="78" cy="154" rx="7" ry="4.5" fill="#ff8f8f"/><ellipse cx="162" cy="154" rx="7" ry="4.5" fill="#ff8f8f"/>
+  <!-- 머리 위 도착 점 -->
+  <path d="M120 72 V52" stroke="#14214d" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="120" cy="40" r="16" fill="#c9f227"/>
+  </g><text x="160" y="380" text-anchor="middle" font-family="Gothic A1, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="20" font-weight="600" fill="#0f1733">안녕하세요, 남길이예요</text><g transform="translate(340,70)">
+  <ellipse cx="120" cy="262" rx="62" ry="8" fill="#0f1733" opacity=".08"/>
+  <!-- 발 -->
+  <rect x="82" y="232" width="30" height="24" rx="12" fill="#14214d"/>
+  <rect x="128" y="232" width="30" height="24" rx="12" fill="#14214d"/>
+  <path d="M62 150 Q36 160 40 186" fill="none" stroke="#14214d" stroke-width="18" stroke-linecap="round"/><path d="M178 150 Q200 150 214 140" fill="none" stroke="#14214d" stroke-width="18" stroke-linecap="round"/>
+  <!-- 몸: 둥근 길모퉁이 표지 -->
+  <rect x="54" y="70" width="132" height="172" rx="60" fill="#14214d"/>
+  <!-- 얼굴 -->
+  <ellipse cx="98" cy="128" rx="17" ry="19" fill="#ffffff"/><ellipse cx="142" cy="128" rx="17" ry="19" fill="#ffffff"/>
+  <circle cx="101" cy="131" r="8" fill="#0f1733"/><circle cx="145" cy="131" r="8" fill="#0f1733"/>
+  <circle cx="104" cy="127" r="3" fill="#ffffff"/><circle cx="148" cy="127" r="3" fill="#ffffff"/>
+  <path d="M100 150 Q120 166 140 150" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/>
+  <ellipse cx="78" cy="154" rx="7" ry="4.5" fill="#ff8f8f"/><ellipse cx="162" cy="154" rx="7" ry="4.5" fill="#ff8f8f"/>
+  <!-- 머리 위 도착 점 -->
+  <path d="M120 72 V52" stroke="#14214d" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="120" cy="40" r="16" fill="#c9f227"/>
+  <rect x="206" y="96" width="10" height="112" rx="5" fill="#b8bfd2"/><path d="M196 92 H262 L276 110 L262 128 H196 Z" fill="#ffffff" stroke="#14214d" stroke-width="4" stroke-linejoin="round"/><path d="M212 110 H252 M240 100 L252 110 L240 120" fill="none" stroke="#14214d" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></g><text x="460" y="380" text-anchor="middle" font-family="Gothic A1, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="20" font-weight="600" fill="#0f1733">이쪽으로 가면 돼요</text><g transform="translate(640,70)">
+  <ellipse cx="120" cy="262" rx="62" ry="8" fill="#0f1733" opacity=".08"/>
+  <!-- 발 -->
+  <rect x="82" y="232" width="30" height="24" rx="12" fill="#14214d"/>
+  <rect x="128" y="232" width="30" height="24" rx="12" fill="#14214d"/>
+  <path d="M62 146 Q34 128 34 104" fill="none" stroke="#14214d" stroke-width="18" stroke-linecap="round"/><path d="M178 150 Q204 160 200 186" fill="none" stroke="#14214d" stroke-width="18" stroke-linecap="round"/>
+  <!-- 몸: 둥근 길모퉁이 표지 -->
+  <rect x="54" y="70" width="132" height="172" rx="60" fill="#14214d"/>
+  <!-- 얼굴 -->
+  <ellipse cx="98" cy="128" rx="17" ry="19" fill="#ffffff"/><ellipse cx="142" cy="128" rx="17" ry="19" fill="#ffffff"/>
+  <circle cx="101" cy="131" r="8" fill="#0f1733"/><circle cx="145" cy="131" r="8" fill="#0f1733"/>
+  <circle cx="104" cy="127" r="3" fill="#ffffff"/><circle cx="148" cy="127" r="3" fill="#ffffff"/>
+  <path d="M104 148 Q120 162 136 148" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/>
+  <ellipse cx="78" cy="154" rx="7" ry="4.5" fill="#ff8f8f"/><ellipse cx="162" cy="154" rx="7" ry="4.5" fill="#ff8f8f"/>
+  <!-- 머리 위 도착 점 -->
+  <path d="M120 72 V52" stroke="#14214d" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="120" cy="40" r="16" fill="#c9f227"/>
+  <path d="M14 84 Q14 60 34 60 Q54 60 54 84 V96 L60 104 H8 L14 96 Z" fill="#c9f227" stroke="#14214d" stroke-width="4" stroke-linejoin="round"/><circle cx="34" cy="110" r="6" fill="#14214d"/><path d="M62 58 L72 50 M66 72 L78 70" stroke="#14214d" stroke-width="4" stroke-linecap="round"/></g><text x="760" y="380" text-anchor="middle" font-family="Gothic A1, Apple SD Gothic Neo, Malgun Gothic, sans-serif" font-size="20" font-weight="600" fill="#0f1733">마감 7일 전이에요</text></svg>
