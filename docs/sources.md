@@ -15,3 +15,14 @@
 | [대구 남구청년센터 '가을방학' 개최 (경북매일, 2026.11.15)](https://kbmaeil.com/article/20261115500135) | 남구청년센터 |
 | [대구 남구 청년정책네트워크 발대식 (뉴스서울, 2024.4.25)](https://newsseoul.co.kr/news/view/1065583833314534) | 남구 청년정책네트워크 |
 | [AI 행정혁신 경진대회 참가자 모집 (계명대 창업지원단)](https://kubic.kmu.ac.kr/kubic2025/35015/subview.do) | 대회 요강·신청서 양식 |
+
+## 시연 정책 자료 (2026-12-07 확인)
+
+| 자료 | 쓴 곳 |
+|---|---|
+| [청년내일저축계좌 2026 신규 가입 기준 (정책브리핑)](https://m.korea.kr/news/reporterView.do?newsId=148964255) | 청년내일저축계좌 카드 |
+| [청년월세 지원 FAQ (전주시, 전국 공통 기준)](https://jeonju.go.kr/youth2/download/faq.pdf) | 청년월세 지원 카드 |
+| [2026 남구다운 청년 창업 지원사업 통합공고 (벤처스퀘어)](https://www.venturesquare.net/announcement/1119312) | 남구다운 청년 창업 카드 |
+| [대구청년 부동산 중개수수료 지원 (opcl)](https://opcl.kr/policy-details/DbXOzqEBGedfapFaKM7j/) | 대구 중개수수료 지원 카드 |
+| [2026 청년카페 취트키 (쿠키뉴스, 2026.4.6)](https://www.kukinews.com/article/view/kuk202604060027) | 취트키 카드 |
+| [자살예방상담전화 109·정신건강위기상담 1577-0199 (정책브리핑)](https://m.korea.kr/news/reporterView.do?newsId=148965074) | 위기 표현 안내 |
