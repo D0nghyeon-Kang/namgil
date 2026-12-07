@@ -21,7 +21,9 @@
 | 자료 | 쓴 곳 |
 |---|---|
 | [청년내일저축계좌 2026 신규 가입 기준 (정책브리핑)](https://m.korea.kr/news/reporterView.do?newsId=148964255) | 청년내일저축계좌 카드 |
-| [청년월세 지원 FAQ (전주시, 전국 공통 기준)](https://jeonju.go.kr/youth2/download/faq.pdf) | 청년월세 지원 카드 |
+| [2026년 청년월세 지원 신청 안내 (복지로 공지)](https://www.bokjiro.go.kr/ssis-tbu/cms/pc/customer/notice/1309500_1141.html) | 청년월세 신청 기간·신청처 |
+| [청년월세 지원 FAQ (전주시, 전국 공통 기준)](https://jeonju.go.kr/youth2/download/faq.pdf) | 청년월세 소득 기준·지원액 |
+| [대구청년 부동산 중개수수료 지원 (브레이크뉴스, 2026.4.2)](https://dk.breaknews.com/207104) | 대구 중개수수료 지원 대상·조건 |
 | [2026 남구다운 청년 창업 지원사업 통합공고 (벤처스퀘어)](https://www.venturesquare.net/announcement/1119312) | 남구다운 청년 창업 카드 |
 | [대구청년 부동산 중개수수료 지원 (opcl)](https://opcl.kr/policy-details/DbXOzqEBGedfapFaKM7j/) | 대구 중개수수료 지원 카드 |
 | [2026 청년카페 취트키 (쿠키뉴스, 2026.4.6)](https://www.kukinews.com/article/view/kuk202604060027) | 취트키 카드 |
