@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://d0nghyeon-kang.github.io/namgil-demo/"><img src="https://img.shields.io/badge/시연_사이트-LIVE-0F7A4A?style=for-the-badge&logo=githubpages&logoColor=white" alt="시연 사이트"></a>
+  <a href="https://namgil-theta.vercel.app/"><img src="https://img.shields.io/badge/시연_사이트-LIVE-0F7A4A?style=for-the-badge&logo=githubpages&logoColor=white" alt="시연 사이트"></a>
   <a href="docs/proposal.md"><img src="https://img.shields.io/badge/제안서-Markdown-14214D?style=for-the-badge&logo=markdown&logoColor=white" alt="제안서"></a>
   <a href="brand/brand-guidelines.pdf"><img src="https://img.shields.io/badge/브랜드_가이드-PDF-C9F227?style=for-the-badge&logo=adobeacrobatreader&logoColor=14214D" alt="브랜드 가이드"></a>
   <a href="https://www.figma.com/design/cFMxfhS2Hyu85H8uXNbEAx"><img src="https://img.shields.io/badge/캐릭터-Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="캐릭터 Figma"></a>
@@ -21,8 +21,8 @@
 <p align="center">
   <b>2026 대구광역시 남구 AI 행정혁신 경진대회</b> 개인 부문 출품작<br>
   남구청 · 계명대학교 창업지원단 주최 · 만든 사람 <a href="https://github.com/D0nghyeon-Kang"><b>D0nghyeon-Kang</b></a> · 2026.12<br>
-  🌐 소개 사이트 <a href="https://d0nghyeon-kang.github.io/namgil-demo/">d0nghyeon-kang.github.io/namgil-demo</a><br>
-  💬 상담 앱 <a href="https://d0nghyeon-kang.github.io/namgil-demo/app.html">d0nghyeon-kang.github.io/namgil-demo/app.html</a>
+  🌐 소개 사이트 <a href="https://namgil-theta.vercel.app/">namgil-theta.vercel.app</a><br>
+  💬 상담 앱 <a href="https://namgil-theta.vercel.app/app.html">namgil-theta.vercel.app/app.html</a> (Gemini 연결)
 </p>
 
 <br>
@@ -208,7 +208,7 @@ flowchart LR
 - 시연의 정책 조건은 **2026-12-07에 보도·공고를 열어 확인한 내용**을 단순화했어요. 일부는 정책 정보 사이트를 근거로 했고, 실제 서비스는 기관 공고 원문만 써야 해요.
 - 위기 표현 감지는 키워드 방식이라 놓치는 표현이 있어요. 실제 서비스에서는 전문기관 검토가 필요해요.
 - 행정 대시보드의 숫자는 **시연용 가상 수치**예요. 실제 운영 시 상담 기록을 동·연령대 단위로 익명 집계해 채워요.
-- 시연 페이지의 상담은 규칙 기반 데모이고, 생성형 AI 연동과 카카오톡 채널 연결은 도입 단계에서 구현해요.
+- Vercel 주소의 상담 앱은 Gemini(`gemini-3.5-flash-lite`)로 말을 이해하고, 자격 판정은 규칙이 해요. 시연은 AI Studio 무료 등급이라 입력이 Google 서비스 개선에 쓰일 수 있어, 실제 운영은 유료 등급을 전제로 해요. 카카오톡 채널 연결은 도입 단계에서 구현해요.
 - 너미·마지는 남구청의 저작물이라 이 저장소에 이미지를 넣지 않았어요. 사용은 남구청과 협의해요.
 - 배우 김남길 씨 공익 캠페인은 **제안 아이디어**이며 본인·소속사와 협의된 내용이 아니에요.
 
@@ -224,9 +224,11 @@ flowchart LR
 
 ## ⚙️ 실행하기
 
-배포된 시연 사이트: **https://d0nghyeon-kang.github.io/namgil-demo/** (공개 저장소 [namgil-demo](https://github.com/D0nghyeon-Kang/namgil-demo)의 GitHub Pages)
+배포된 시연 사이트: **https://namgil-theta.vercel.app/** (Vercel, 상담 앱은 Gemini로 말을 이해) · 예비 주소 https://d0nghyeon-kang.github.io/namgil-demo/ (GitHub Pages, 규칙 방식만)
 
-- 소개 페이지: `index.html` · 상담 앱(남길이와 대화): [`app.html`](https://d0nghyeon-kang.github.io/namgil-demo/app.html)
+공개 저장소 [namgil-demo](https://github.com/D0nghyeon-Kang/namgil-demo)에 올리면 두 곳 모두 자동으로 다시 배포돼요. Gemini 함수는 `site/api/understand.js`, 키는 Vercel 환경 변수 `GEMINI_API_KEY`에만 있어요.
+
+- 소개 페이지: `index.html` · 상담 앱(남길이와 대화): [`app.html`](https://namgil-theta.vercel.app/app.html)
 
 로컬에서는 빌드 없이 정적 파일로 열려요.
 
