@@ -21,7 +21,8 @@
 <p align="center">
   <b>2026 대구광역시 남구 AI 행정혁신 경진대회</b> 개인 부문 출품작<br>
   남구청 · 계명대학교 창업지원단 주최 · 만든 사람 <a href="https://github.com/D0nghyeon-Kang"><b>D0nghyeon-Kang</b></a> · 2026.12<br>
-  🌐 소개 사이트 <a href="https://d0nghyeon-kang.github.io/namgil-demo/">d0nghyeon-kang.github.io/namgil-demo</a> · 💬 상담 앱 <a href="https://d0nghyeon-kang.github.io/namgil-demo/app.html">d0nghyeon-kang.github.io/namgil-demo/app.html</a>
+  🌐 소개 사이트 <a href="https://d0nghyeon-kang.github.io/namgil-demo/">d0nghyeon-kang.github.io/namgil-demo</a><br>
+  💬 상담 앱 <a href="https://d0nghyeon-kang.github.io/namgil-demo/app.html">d0nghyeon-kang.github.io/namgil-demo/app.html</a>
 </p>
 
 <br>
