@@ -224,6 +224,8 @@ flowchart LR
 
 배포된 시연 사이트: **https://d0nghyeon-kang.github.io/namgil-demo/** (공개 저장소 [namgil-demo](https://github.com/D0nghyeon-Kang/namgil-demo)의 GitHub Pages)
 
+- 소개 페이지: `index.html` · 상담 앱(남길이와 대화): [`app.html`](https://d0nghyeon-kang.github.io/namgil-demo/app.html)
+
 로컬에서는 빌드 없이 정적 파일로 열려요.
 
 ```bash
