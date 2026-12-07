@@ -52,26 +52,30 @@
 ## 🎬 화면
 
 <p align="center">
-  <img src="docs/assets/screens/01-hero-chat.png" alt="첫 화면과 상담 창" width="100%">
-  <br><sub><b>① 상담 창</b> — 상황을 말하거나 칩을 누르면 정책을 신청 가능 / 확인 필요 / 해당 없음으로 나누고 조건별 ✓ ? ✕ 근거를 보여 줘요</sub>
+  <img src="docs/assets/screens/01-app.png" alt="상담 앱: 남길이와 대화하고 정책 카드를 받는 화면" width="100%">
+  <br><sub><b>① 상담 앱</b> — 남길이와 대화하면 왼쪽에 알아들은 조건이 채워지고, 정책을 자격 맞음 / 확인 필요 / 해당 없음으로 나눠 보여 줘요</sub>
 </p>
 
 <table>
   <tr>
-    <td width="50%"><img src="docs/assets/screens/02-review.png" alt="상담사 검수 화면"><p align="center"><sub><b>② 상담사 검수</b> — 들어온 상담 목록 옆에 AI 판정 초안, '승인하고 보내기'로 사람이 먼저 확인해요</sub></p></td>
-    <td width="50%"><img src="docs/assets/screens/03-features.png" alt="판정 근거와 마감 알림"><p align="center"><sub><b>③ 근거 · 알림 · 권한</b> — 조건 체크리스트, 마감 7일·1일 전 알림톡, AI가 하는 일과 안 하는 일</sub></p></td>
+    <td width="50%"><img src="docs/assets/screens/02-app-card.png" alt="정책 카드 자세히"><p align="center"><sub><b>② 정책 카드</b> — 받을 금액·준비 서류, 무엇을 확인하면 되는지, 복지로·정부24 바로가기, 출처와 확인일</sub></p></td>
+    <td width="50%"><img src="docs/assets/screens/03-app-talk.png" alt="자연스러운 대화"><p align="center"><sub><b>③ 자연스러운 대화</b> — 인사나 정책 질문에도 답하고, 판정에 필요한 조건은 자연스럽게 이어서 물어봐요</sub></p></td>
   </tr>
   <tr>
-    <td width="50%"><img src="docs/assets/screens/04-dashboard.png" alt="행정 대시보드"><p align="center"><sub><b>④ 행정 대시보드</b> — 많이 찾은 정책과 탈락 원인을 동·연령대 집계로만 보여 줘요(시연용 가상 수치)</sub></p></td>
-    <td width="50%"><img src="docs/assets/screens/06-faq.png" alt="도입 질문과 일정"><p align="center"><sub><b>⑤ 도입 질문 · 일정</b> — 정확도, 개인정보, 앱 설치, 2027년 4단계 도입 일정</sub></p></td>
+    <td width="50%"><img src="docs/assets/screens/00-landing.png" alt="소개 페이지 첫 화면"><p align="center"><sub><b>④ 소개 페이지</b> — 서비스 소개와 상담 앱 미리보기, '내 정책 찾기'를 누르면 앱으로 넘어가요</sub></p></td>
+    <td width="50%"><img src="docs/assets/screens/04-review.png" alt="상담사 검수 화면"><p align="center"><sub><b>⑤ 상담사 검수</b> — 들어온 상담 목록 옆에 AI 판정 초안, '승인하고 보내기'로 사람이 먼저 확인해요</sub></p></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="docs/assets/screens/05-dashboard.png" alt="행정 대시보드"><p align="center"><sub><b>⑥ 행정 대시보드</b> — 많이 찾은 정책과 탈락 원인을 동·연령대 집계로만 보여 줘요(시연용 가상 수치)</sub></p></td>
+    <td width="50%"><img src="docs/assets/screens/06-faq.png" alt="도입 질문과 일정"><p align="center"><sub><b>⑦ 도입 질문 · 일정</b> — 정확도, 개인정보, 앱 설치, 2027년 4단계 도입 일정</sub></p></td>
   </tr>
 </table>
 
 ### 📱 모바일
 
 <p align="center">
-  <img src="docs/assets/screens/mobile.png" alt="모바일 화면: 상담 창, 검수, 대시보드, 질문" width="100%">
-  <br><sub>390px 기준 · 상담 창 · 상담사 검수 · 대시보드 · 도입 질문</sub>
+  <img src="docs/assets/screens/mobile.png" alt="모바일 화면: 소개, 상담 앱 정책 카드, 상담사 검수, 대시보드" width="100%">
+  <br><sub>390px 기준 · 소개 페이지 · 상담 앱 정책 카드 · 상담사 검수 · 대시보드</sub>
 </p>
 
 <br>
@@ -152,6 +156,7 @@ flowchart LR
 - **되묻기** — 나이·주거·활동·거주·소득 중 빠진 조건만 하나씩 물어보고 선택 칩을 보여 줘요.
 - **근거와 출처** — 정책 카드마다 근거 요약, 출처 링크, 자료 확인일을 붙여요. 공고가 바뀌어 낡은 정보가 되면 확인일로 드러나요.
 - **자격과 시기를 따로** — '자격 맞음 / 확인 필요 / 해당 없음'과 '지금 신청 가능 / 곧 시작 / 다음 공고 대기'를 따로 보여 줘요. 마감된 정책은 '공고 나오면 알림 받기'로 이어요.
+- **자연스러운 대화** — 인사·감사·정책 질문에는 Gemini가 정책 자료 안에서만 짧게 답하고(자료에 없는 금액·날짜는 지어내지 않음), 판정에 필요한 조건은 같은 질문을 되풀이하지 않고 이어서 물어봐요. AI가 없을 때는 규칙 응답으로 대신해요.
 - **모르면 모른다** — 자료에 없는 질문에는 지어내지 않고 담당 부서 연결을 안내해요.
 - **위기 표현 먼저** — 위기 표현이 나오면 정책 안내를 멈추고 자살예방상담전화 109, 정신건강위기상담 1577-0199, 상담사 연결을 먼저 안내해요.
 - **바로 신청하러 가기** — 카드마다 신청 사이트(복지로 등)와 서류 발급처(정부24 주민등록등본 등) 버튼을 달았고, 새 창으로 열리는 링크에는 ↗ 표시를 붙였어요.
