@@ -52,8 +52,8 @@
 ## 🎬 화면
 
 <p align="center">
-  <img src="docs/assets/screens/01-app.png" alt="상담 앱: 남길이와 대화하고 정책 카드를 받는 화면" width="100%">
-  <br><sub><b>① 상담 앱</b> — 남길이와 대화하면 왼쪽에 알아들은 조건이 채워지고, 정책을 자격 맞음 / 확인 필요 / 해당 없음으로 나눠 보여 줘요</sub>
+  <img src="docs/assets/screens/01-app.png" alt="상담 앱: 디딤과 대화하고 정책 카드를 받는 화면" width="100%">
+  <br><sub><b>① 상담 앱</b> — 디딤과 대화하면 왼쪽에 알아들은 조건이 채워지고, 정책을 자격 맞음 / 확인 필요 / 해당 없음으로 나눠 보여 줘요</sub>
 </p>
 
 <table>
@@ -149,7 +149,7 @@ flowchart LR
 | 구성 | 파일 | 하는 일 |
 | --- | --- | --- |
 | 공용 판정 엔진 | `site/assets/namgil-engine.js` | 정책 자료·규칙 판정·말 이해 규칙을 상담 앱과 서버가 함께 써요 |
-| 상담 앱 | `site/app.html` | 남길이와 대화, 정책 카드, 상담사 연결·답변 확인 |
+| 상담 앱 | `site/app.html` | 디딤과 대화, 정책 카드, 상담사 연결·답변 확인 |
 | 말 이해 API | `site/api/understand.js` | Gemini로 문장 → 조건값·의도·짧은 답 (판정은 안 함) |
 | 상담사 연결 | `site/api/handoff.js` | 조건값만 담아 상담 건 접수(접수번호), 답변 확인 |
 | 상담사 화면 | `site/counselor.html` · `site/api/counselor.js` | 비밀번호로 들어가 AI 초안을 승인하거나 고쳐서 보내기 |
@@ -194,17 +194,17 @@ flowchart LR
 
 - 로고는 `brand-identity` 스킬로 세 방향을 만들어 고른 **모퉁이 길**이에요. 남길의 첫 자음 'ㄴ'을 한 번 꺾이는 굵은 길로 그리고, 끝의 라임색 점이 청년이 남길 '첫 발자국'이에요. 색은 대회 포스터의 남색(#14214d)과 라임(#c9f227)을 이어받았어요.
 - 시연 페이지는 `design-taste-frontend` 스킬 절차로 만들고, 1440 · 1024 · 820 · 768 · 390 레이아웃 검사를 돌렸어요.
-- 안내 캐릭터는 남구 대표 캐릭터 **너미·마지**를 쓰는 것이 기본안이고, 쓸 수 없을 때를 위해 전용 캐릭터 **남길이**를 [Figma](https://www.figma.com/design/cFMxfhS2Hyu85H8uXNbEAx)에 만들어 뒀어요.
+- 안내 캐릭터는 남구 대표 캐릭터 **너미·마지**를 쓰는 것이 기본안이고, 쓸 수 없을 때를 위해 전용 캐릭터 **디딤**을 [Figma](https://www.figma.com/design/cFMxfhS2Hyu85H8uXNbEAx)에 만들어 뒀어요.
 
 </details>
 
 <br>
 
-## 🧸 안내 캐릭터 남길이
+## 🧸 안내 캐릭터 디딤
 
-<p align="center"><img src="character/namgili-sheet.png" alt="남길이 포즈 3종: 인사, 안내, 알림" width="100%"></p>
+<p align="center"><img src="character/namgili-sheet.png" alt="디딤 포즈 3종: 인사, 안내, 알림" width="100%"></p>
 
-남구 골목 모퉁이마다 서 있는 '길 안내 표지판'을 모티브로 디자인한 **남길이**는 청년이 남구에서 자기 길을 찾고, 그 길에 첫 발자국을 남길 수 있도록 돕는 안내 캐릭터예요.
+남구 골목 모퉁이마다 서 있는 '길 안내 표지판'을 모티브로 디자인한 **디딤**은 청년이 남구에서 자기 길을 찾고, 그 길에 첫 발자국을 남길 수 있도록 돕는 안내 캐릭터예요. 이름은 청년이 남구에 첫발을 '디딘다'는 뜻에서 지었어요.
 
 - **둥근 남색 몸** — 밤길에도 눈에 띄는 표지판처럼 든든하고 믿음직한 모습
 - **머리 위 라임색 점** — 청년이 남구에 남길 첫 발자국. 남길 로고의 라임색 점과 같은 색
@@ -249,7 +249,7 @@ flowchart LR
 
 공개 저장소 [namgil-demo](https://github.com/D0nghyeon-Kang/namgil-demo)에 올리면 두 곳 모두 자동으로 다시 배포돼요. Gemini 함수는 `site/api/understand.js`, 키는 Vercel 환경 변수 `GEMINI_API_KEY`에만 있어요.
 
-- 소개 페이지: `index.html` · 상담 앱(남길이와 대화): [`app.html`](https://namgu-namgil.vercel.app/app.html)
+- 소개 페이지: `index.html` · 상담 앱(디딤과 대화): [`app.html`](https://namgu-namgil.vercel.app/app.html)
 
 로컬에서는 빌드 없이 정적 파일로 열려요.
 
@@ -264,7 +264,7 @@ python3 -m http.server 8000      # http://localhost:8000
 ```
 site/                 시연 페이지 (index.html + design-taste-frontend 키트 중 쓰는 파일만)
 brand/                로고(SVG·PNG, 앱 아이콘, 파비콘), 브랜드 가이드 PDF, 디자인 토큰
-character/            안내 캐릭터 남길이 (SVG·PNG, 포즈 시트)
+character/            안내 캐릭터 디딤 (SVG·PNG, 포즈 시트)
 docs/
   proposal.md         경진대회 제안서 본문
   sources.md          제안서 근거 자료 목록
