@@ -65,7 +65,7 @@
   </tr>
   <tr>
     <td width="50%"><img src="docs/assets/screens/00-landing.png" alt="소개 페이지 첫 화면"><p align="center"><sub><b>④ 소개 페이지</b> — 서비스 소개와 상담 앱 미리보기, '내 정책 찾기'를 누르면 앱으로 넘어가요</sub></p></td>
-    <td width="50%"><img src="docs/assets/screens/04-review.png" alt="상담사 검수 화면"><p align="center"><sub><b>⑤ 상담사 검수</b> — 들어온 상담 목록 옆에 AI 판정 초안, '승인하고 보내기'로 사람이 먼저 확인해요</sub></p></td>
+    <td width="50%"><img src="docs/assets/screens/04-review.png" alt="상담사 검수 화면"><p align="center"><sub><b>⑤ 상담사 검수</b> — 들어온 상담 목록 옆에 규칙 판정 결과와 AI 답변 초안, '승인하고 보내기'로 사람이 먼저 확인해요</sub></p></td>
   </tr>
   <tr>
     <td width="50%"><img src="docs/assets/screens/05-dashboard.png" alt="행정 대시보드"><p align="center"><sub><b>⑥ 행정 대시보드</b> — 많이 찾은 정책과 탈락 원인을 동·연령대 집계로만 보여 줘요(시연용 가상 수치)</sub></p></td>
